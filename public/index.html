@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wallet Week</title><link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="bar"><a href="/">Wallet Week</a><span>Solana mainnet</span></header>
+<main>
+<h1>Your wallet, this week.</h1>
+<p>See what a Solana address holds today and review its largest recent swaps.</p>
+<form id="lookup"><label for="address">Public Solana address</label>
+<div class="input-row"><input id="address" spellcheck="false" autocomplete="off" placeholder="Paste a wallet address" required><button>View wallet</button></div>
+</form>
+<p id="status" role="status"></p>
+<section id="digest" hidden>
+<div class="overview"><div><div class="caption">Current indexed holdings</div><strong id="value"></strong></div><p id="period"></p></div>
+<p id="coverage"></p>
+<div class="columns">
+<section><h2>Largest holdings</h2><ul id="holdings"></ul></section>
+<section><h2>Largest recent swaps</h2><ul id="swaps"></ul><small>For routed swaps, size shows the largest indexed leg.</small></section>
+</div>
+</section>
+</main>
+<footer><a href="https://www.coingecko.com/en/api">Data by Coingecko API</a><span>Transaction status from Solana RPC</span></footer>
+</body>
+</html>
