@@ -1,6 +1,8 @@
-﻿# Wallet Week
+# Wallet Week
 
 A read-only Solana wallet digest. Paste a public address to see its current indexed value, largest holdings, and largest indexed swaps during the last seven days. No wallet connection is required.
+
+[Open the live Netlify app](https://solana-wallet-week.netlify.app/)
 
 ## Run locally
 
